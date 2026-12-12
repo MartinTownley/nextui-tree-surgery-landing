@@ -48,7 +48,7 @@ export const Navbar = () => {
         <NavbarContent className="hidden md:flex" justify="end">
           <NavbarLinks />
 
-          <div className="border-l border-gray-700  h-8 self-center "></div>
+          <div className="border-l border-stone-700  h-8 self-center "></div>
           {/* Divider */}
           <NavbarPhoneNo />
         </NavbarContent>

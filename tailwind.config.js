@@ -26,7 +26,8 @@ module.exports = {
     },
     extend: {
       fontFamily: {
-        sans: ["var(--font-sans)"],
+        sans: ["var(--font-sans)", "sans-serif"],
+        serif: ["var(--font-serif)", "serif"],
         mono: ["var(--font-mono)"],
         imbue: ["var(--font-imbue)"],
         roboto: ["var(--font-roboto)"],
@@ -48,14 +49,6 @@ module.exports = {
   darkMode: "class",
   plugins: [
     // require("@tailwindcss/forms")({ strategy: "class" }),
-    heroui({
-      themes: {
-        dark: {
-          colors: {
-            "custom-orange": "#f09905",
-          },
-        },
-      },
-    }),
+    heroui(),
   ],
 };

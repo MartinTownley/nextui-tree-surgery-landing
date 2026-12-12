@@ -10,6 +10,23 @@
   --brighter-orange-color: #ddad1b;
 }
 
+/* Headings use Merriweather; body text uses Lato (set on <body>) */
+@layer base {
+  /* Lato has a small x-height; scale text so it reads closer to Merriweather (~9% larger) */
+  body {
+    font-size-adjust: 0.55;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+}
+
 .swiper-button-next:after,
 .swiper-button-prev:after {
   font-size: 30px !important;

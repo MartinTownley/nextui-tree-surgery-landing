@@ -5,8 +5,6 @@ import { reviews } from "@/data/reviews";
 import useEmblaCarousel from "embla-carousel-react";
 import { Card, CardHeader, CardBody } from "@heroui/react";
 import { usePrevNextButtons } from "../Services/EmblaCarouselArrowButtons";
-import clsx from "clsx";
-import { roboto_mono } from "@/config/fonts";
 import { motion } from "framer-motion";
 
 const stars = "★★★★★";
@@ -128,7 +126,7 @@ export default function ReviewsSection() {
               →
             </button>
           </div>
-          <div className={clsx(roboto_mono.className)}>
+          <div>
             <p className="md:hidden text-center text-white/50 text-xs mt-3">
               Swipe to explore
             </p>

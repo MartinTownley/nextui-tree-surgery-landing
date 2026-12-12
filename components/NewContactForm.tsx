@@ -2,12 +2,10 @@
 import { sendMessage, sendCopy } from "@/app/_actions/actions.resend";
 import { contactFormSchema, defaultFormValues } from "@/app/lib/schema";
 import { zodResolver } from "@hookform/resolvers/zod";
-import clsx from "clsx";
 import { useForm, Controller } from "react-hook-form";
 import { z as zod } from "zod";
 import { toast } from "sonner";
 import { Button, Input, Textarea, Checkbox } from "@heroui/react";
-import { roboto_mono } from "@/config/fonts";
 type TContactFormSchema = zod.infer<typeof contactFormSchema>;
 import { motion } from "framer-motion";
 
@@ -100,11 +98,11 @@ export default function NewContactForm() {
         className="mx-auto max-w-lg px-4 py-8 sm:px-6 lg:px-8 md:scale-105 lg:scale-110"
       >
         <header className="text-center sm:text-center">
-          <h2 className="mb-4 text-4xl tracking-tight font-extrabold text-gray-900 dark:text-white">
+          <h2 className="mb-4 text-4xl tracking-tight font-extrabold text-stone-900 dark:text-white">
             Contact Us
           </h2>
           <div className="mb-6 px-8 sm:px-0">
-            <p className="font-light text-gray-500 dark:text-gray-400 sm:text-xl">
+            <p className="font-light text-stone-500 dark:text-stone-400 sm:text-xl">
               Please send us a message using the form below, and we will respond
               as soon as we can.
             </p>
@@ -114,12 +112,7 @@ export default function NewContactForm() {
             className="space-y-6 border-t"
             noValidate
           >
-            <div
-              className={clsx(
-                "rounded-md shadow-sm space-y-4 mt-4",
-                roboto_mono.className,
-              )}
-            >
+            <div className="rounded-md shadow-sm space-y-4 mt-4">
               <div>
                 <Controller
                   name="senderName"
@@ -209,7 +202,7 @@ export default function NewContactForm() {
               <div>
                 <Button
                   type="submit"
-                  className="bg-custom-orange font-bold border"
+                  className="bg-secondary-orange font-bold border"
                   // color="secondary"
                   isDisabled={!isValid}
                   isLoading={isSubmitting}

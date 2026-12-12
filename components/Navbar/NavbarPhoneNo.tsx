@@ -6,7 +6,7 @@ const NavbarPhoneNo = () => {
     <NavbarContent className="hidden md:inline-block" justify="end">
       <NavbarItem className=" justify-end">
         <span
-          className={`flex flex-col items-center large-font ${bungee.className}`}
+          className={`flex flex-col items-center large-font [font-size-adjust:none] ${bungee.className}`}
         >
           <span className="block lg:hidden text-right">
             07956-

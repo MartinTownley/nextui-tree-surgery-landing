@@ -2,7 +2,7 @@ import "@/styles/globals.css";
 import "@/styles/embla.css";
 import { Metadata, Viewport } from "next";
 import { siteConfig } from "@/config/site";
-import { merriweather } from "@/config/fonts";
+import { lato, merriweather } from "@/config/fonts";
 // import { Roboto, Inter } from "next/font/google";
 import { Providers } from "./providers";
 import { Navbar } from "@/components/Navbar/navbar";
@@ -41,8 +41,9 @@ export default function RootLayout({
       <head />
       <body
         className={clsx(
-          "min-h-screen bg-background antialiased",
-          merriweather.className
+          "min-h-screen bg-background antialiased font-sans",
+          lato.variable,
+          merriweather.variable
         )}
       >
         <Providers themeProps={{ attribute: "class", defaultTheme: "dark" }}>
