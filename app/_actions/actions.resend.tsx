@@ -34,7 +34,7 @@ function validateContactData(data: FieldInputs): ValidationResult {
   const parsedData = contactFormSchema.safeParse(data);
 
   if (!parsedData.success) {
-    console.log("Validation error:", parsedData.error.format());
+    console.log("Validation error:", parsedData.error.flatten());
     return {
       success: false,
       error: "Invalid form data",

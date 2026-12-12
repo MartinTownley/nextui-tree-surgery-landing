@@ -40,7 +40,7 @@ export default function HeroUIReviewCard() {
       onMouseEnter={pause}
       onMouseLeave={resume}
     >
-      <AnimatePresence initial={false}>
+      <AnimatePresence initial={false} mode="popLayout">
         {visible.map((review) => (
           <motion.div
             key={review.name}

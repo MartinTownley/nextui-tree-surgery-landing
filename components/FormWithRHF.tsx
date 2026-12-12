@@ -5,8 +5,7 @@ import { useForm } from "react-hook-form";
 import type { FieldErrors, FieldValues } from "react-hook-form";
 import { contactFormSchema } from "@/app/lib/schema";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { isDirty, z as zod } from "zod";
-import { DevTool } from "@hookform/devtools";
+import { z as zod } from "zod";
 
 type TContactFormSchema = zod.infer<typeof contactFormSchema>;
 
@@ -87,7 +86,6 @@ export default function FormWithRHF() {
           Submit
         </button>
       </form>
-      <DevTool control={control} />
     </div>
   );
 }
