@@ -2,7 +2,7 @@
 import { useState, useEffect, useRef } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Card, CardHeader, CardBody } from "@heroui/react";
-import { reviews } from "@/data/reviews";
+import { heroReviews } from "@/data/reviews";
 
 const stars = "★★★★★";
 
@@ -13,7 +13,7 @@ export default function HeroUIReviewCard() {
 
   useEffect(() => {
     intervalRef.current = setInterval(() => {
-      setStartIndex((startIndex) => (startIndex + 1) % reviews.length);
+      setStartIndex((startIndex) => (startIndex + 1) % heroReviews.length);
     }, 5000);
     return () => clearInterval(intervalRef.current!);
   }, []);
@@ -24,14 +24,14 @@ export default function HeroUIReviewCard() {
 
   const resume = () => {
     intervalRef.current = setInterval(() => {
-      setStartIndex((startIndex) => (startIndex + 1) % reviews.length);
+      setStartIndex((startIndex) => (startIndex + 1) % heroReviews.length);
     }, 5000);
   };
 
   const visible = [
-    reviews[startIndex % reviews.length],
-    reviews[(startIndex + 1) % reviews.length],
-    reviews[(startIndex + 2) % reviews.length],
+    heroReviews[startIndex % heroReviews.length],
+    heroReviews[(startIndex + 1) % heroReviews.length],
+    heroReviews[(startIndex + 2) % heroReviews.length],
   ];
 
   return (
@@ -43,7 +43,7 @@ export default function HeroUIReviewCard() {
       <AnimatePresence initial={false} mode="popLayout">
         {visible.map((review) => (
           <motion.div
-            key={review.name}
+            key={`${review.name}-${review.text.slice(0, 20)}`}
             layout
             initial={{ y: 100, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
@@ -69,7 +69,7 @@ export default function HeroUIReviewCard() {
               </CardHeader>
               <CardBody className="pt-2">
                 <p className="text-sm leading-relaxed ">
-                  &ldquo;{review.shortText}&rdquo;
+                  &ldquo;{review.text}&rdquo;
                 </p>
               </CardBody>
             </Card>

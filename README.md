@@ -64,6 +64,12 @@ and provides an easy way for clients to request quotes or contact the team.
 - TypeScript — static typing and intellisense
 - Vercel — hosting and deployment
 
+### **Updating reviews**
+
+Open the Google Maps Reviews tab (sorted by Newest) and scroll past any new ones.
+Run the grab-reviews DevTools snippet (Cmd + Enter), then copy(__reviews) in the Console.
+Run npm run sync:reviews.
+
 ---
 
 ## Author

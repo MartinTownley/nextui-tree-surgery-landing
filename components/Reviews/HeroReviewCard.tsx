@@ -1,9 +1,9 @@
-import { reviews } from "@/data/reviews";
+import { heroReviews } from "@/data/reviews";
 
 const stars = "★★★★★";
 
 export default function HeroReviewCard() {
-  const review = reviews[0];
+  const review = heroReviews[0];
 
   return (
     <div className="hidden md:flex flex-col justify-center items-center flex-1 px-8">
@@ -13,7 +13,7 @@ export default function HeroReviewCard() {
 
         {/* Short text */}
         <p className="text-white/90 text-sm leading-relaxed mb-4">
-          &ldquo;{review.shortText}&rdquo;
+          &ldquo;{review.text}&rdquo;
         </p>
 
         {/* Reviewer name + year */}
