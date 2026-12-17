@@ -26,7 +26,7 @@ const NavbarMenuItems = ({
               data-active={isActive ? "true" : "false"}
               className={clsx(
                 isActive ? "bg-secondary-orange text-white" : "",
-                "px-2 py-1 rounded-md"
+                "px-2 py-1 rounded-md",
               )}
             >
               <Link

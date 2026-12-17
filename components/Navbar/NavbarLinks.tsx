@@ -21,7 +21,7 @@ const NavbarLinks = () => {
             <Link
               href={link.href}
               className={`flex h-full items-end px-2 py-2 ${
-                isActive ? "font-extrabold text-brighter-orange" : "text-white"
+                isActive ? "font-extrabold text-white" : "text-brighter-orange"
               } text-lg md:text-medium lg:text-lg`}
             >
               {link.label}

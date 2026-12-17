@@ -20,7 +20,7 @@ export const Navbar = () => {
       isBordered
       isMenuOpen={isMenuOpen}
       onMenuOpenChange={setIsMenuOpen}
-      className="flex bg-main-green bg-[url('/nnnoise6.svg')] bg-cover"
+      className="flex bg-black bg-[url('/nnnoise6.svg')] bg-cover"
       classNames={{
         item: [
           "flex",
@@ -33,7 +33,7 @@ export const Navbar = () => {
           "data-[active=true]:after:right-0",
           "data-[active=true]:after:h-[4px]",
           // "data-[active=true]:after:rounded[2px]",
-          "data-[active=true]:after:bg-brighter-orange",
+          "data-[active=true]:after:bg-white",
         ],
       }}
     >
